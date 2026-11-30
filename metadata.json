@@ -1,0 +1,8 @@
+{
+  "name": "Orden de Trabajo Digital",
+  "description": "Gestión digital de órdenes de trabajo para Servicio Técnico Autorizado (STA), inventario de recepción, firma digital en pantalla, base de datos SQL y generación de PDF secuencial único.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
